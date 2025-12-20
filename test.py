@@ -21,7 +21,7 @@ transform = weights.transforms()
 tracker = BoostTrack(reid_weights=Path('osnet_x0_25_msmt17.pt'), device=device, half=False)
 
 # Start video capture
-cap = cv2.VideoCapture(r'/videos/example_video.mp4') # Replace with your video path
+cap = cv2.VideoCapture(0)
 
 with torch.inference_mode():
     while True:
