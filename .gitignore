@@ -2,3 +2,13 @@
 yolov*
 osnet*
 video
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.csv
+*.json
